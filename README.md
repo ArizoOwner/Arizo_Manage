@@ -104,7 +104,7 @@ All planned phases are built and pass their tests. The native parts (SMS capture
 
 ## License
 
-**Copyright © 2026 AmirHossein (Arizo). All rights reserved.**
+**Copyright © 2026 Arizo Team. All rights reserved.**
 
 This is **proprietary, source-available** software, not open source. You may read the code and run a build on your own devices for personal, non-commercial use. Copying, modifying, redistributing, publishing builds, commercial use, re-branding and using the code to train AI models are not allowed without written permission. "Arizo" and "Arizo Manage" are trademarks.
 
@@ -114,6 +114,6 @@ This is **proprietary, source-available** software, not open source. You may rea
 
 <a href="https://arizoteam.ir"><img src="docs/assets/readme/footer.svg" width="100%" alt="Arizo Team"></a>
 
-<sub>© 2026 AmirHossein (Arizo). All rights reserved.</sub>
+<sub>© 2026 Arizo Team. All rights reserved.</sub>
 
 </div>

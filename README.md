@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/ArizoOwner/Arizo_Manage/releases/latest"><img src="docs/assets/readme/hero-en.webp" width="100%" alt="Arizo Manage"></a>
+<a href="https://github.com/ArizoOwner/Arizo_Manage/releases/latest"><img src="docs/assets/readme/hero-en.svg" width="100%" alt="Arizo Manage"></a>
 
 <a href="https://arizoteam.ir"><img src="docs/assets/arizo-team.svg" height="76" alt="A project by Arizo Team"></a>
 
@@ -13,7 +13,7 @@
 
 **A personal finance vault that never talks to a server.**
 
-<a href="https://github.com/ArizoOwner/Arizo_Manage/releases/latest"><img src="docs/assets/readme/button-en.webp" height="56" alt="Get Arizo Manage"></a>
+<a href="https://github.com/ArizoOwner/Arizo_Manage/releases/latest"><img src="docs/assets/readme/button-en.svg" height="56" alt="Get Arizo Manage"></a>
 
 </div>
 
@@ -112,7 +112,7 @@ This is **proprietary, source-available** software, not open source. You may rea
 
 <div align="center">
 
-<a href="https://arizoteam.ir"><img src="docs/assets/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+<a href="https://arizoteam.ir"><img src="docs/assets/readme/footer.svg" width="100%" alt="Arizo Team"></a>
 
 <sub>© 2026 AmirHossein Tighi (Arizo). All rights reserved.</sub>
 

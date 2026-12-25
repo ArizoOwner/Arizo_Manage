@@ -2,6 +2,8 @@
 
 <img src="docs/assets/banner-en.svg" alt="Arizo Manage — your private wealth observatory" width="100%"/>
 
+<a href="https://arizoteam.ir"><img src="docs/assets/arizo-team.svg" height="76" alt="A project by Arizo Team"></a>
+
 **English** · [فارسی](README.fa.md)
 
 <img alt="React 19" src="https://img.shields.io/badge/React-19-00D69F?style=for-the-badge&logo=react&logoColor=white&labelColor=0D111A"/>
